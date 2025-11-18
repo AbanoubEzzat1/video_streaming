@@ -1,35 +1,4 @@
-// import 'package:flutter/material.dart';
-// import '../screens/video_screen.dart';
-// class HomeScreen extends StatelessWidget{
-//   @override
-//   Widget build(BuildContext c){
-//     return Scaffold(
-//       appBar: AppBar(title: Text('Video Streaming Task')),
-//       body: Center(
-//         child: Column(
-//           mainAxisSize: MainAxisSize.min,
-//           children: [
-//             ElevatedButton(
-//               onPressed: (){
-//                 Navigator.pushNamed(c, VideoScreen.routeName, arguments: {'source':'youtube','id':'BTICpPmf1yA'});
-//               },
-//               child: Text('Play YouTube Video'),
-//             ),
-//             SizedBox(height: 16),
-//             ElevatedButton(
-//               onPressed: (){
-//                 Navigator.pushNamed(c, VideoScreen.routeName, arguments: {'source':'mp4','url':'https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/BigBuckBunny.mp4'});
-//               },
-//               child: Text('Play Server-hosted MP4'),
-//             ),
-//           ],
-//         ),
-//       ),
-//     );
-//   }
-// }
-//################################################
-// ignore_for_file: deprecated_member_use
+
 
 import 'package:flutter/material.dart';
 import 'package:flutter/services.dart';
