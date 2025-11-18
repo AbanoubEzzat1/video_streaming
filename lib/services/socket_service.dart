@@ -14,9 +14,12 @@ class SocketService with ChangeNotifier {
     socket = IO.io(
       'http://10.0.2.2:3000', 
       IO.OptionBuilder()
-          .setTransports(['websocket'])
-          .enableAutoConnect()
-          .build(),
+      .setTransports(['websocket'])
+      .enableAutoConnect()
+      .enableReconnection()
+      .setReconnectionAttempts(5)
+      .setReconnectionDelay(2000)
+      .build(),
     );
 
     socket!.on('connect', (_) {
